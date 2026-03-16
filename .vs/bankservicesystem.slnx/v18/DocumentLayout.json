@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Gss Projects\\File Handling and multi threading\\bankservicesystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E21C2C8-01B1-0428-3F26-A79436BE2BF1}|bankservicesystem.csproj|c:\\gss projects\\file handling and multi threading\\bankservicesystem\\list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E21C2C8-01B1-0428-3F26-A79436BE2BF1}|bankservicesystem.csproj|solutionrelative:list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E21C2C8-01B1-0428-3F26-A79436BE2BF1}|bankservicesystem.csproj|c:\\gss projects\\file handling and multi threading\\bankservicesystem\\dervied cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E21C2C8-01B1-0428-3F26-A79436BE2BF1}|bankservicesystem.csproj|solutionrelative:dervied cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E21C2C8-01B1-0428-3F26-A79436BE2BF1}|bankservicesystem.csproj|c:\\gss projects\\file handling and multi threading\\bankservicesystem\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E21C2C8-01B1-0428-3F26-A79436BE2BF1}|bankservicesystem.csproj|solutionrelative:bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E21C2C8-01B1-0428-3F26-A79436BE2BF1}|bankservicesystem.csproj|c:\\gss projects\\file handling and multi threading\\bankservicesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E21C2C8-01B1-0428-3F26-A79436BE2BF1}|bankservicesystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "list.cs",
+              "DocumentMoniker": "C:\\Gss Projects\\File Handling and multi threading\\bankservicesystem\\list.cs",
+              "RelativeDocumentMoniker": "list.cs",
+              "ToolTip": "C:\\Gss Projects\\File Handling and multi threading\\bankservicesystem\\list.cs",
+              "RelativeToolTip": "list.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T03:14:35.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dervied cs.cs",
+              "DocumentMoniker": "C:\\Gss Projects\\File Handling and multi threading\\bankservicesystem\\dervied cs.cs",
+              "RelativeDocumentMoniker": "dervied cs.cs",
+              "ToolTip": "C:\\Gss Projects\\File Handling and multi threading\\bankservicesystem\\dervied cs.cs",
+              "RelativeToolTip": "dervied cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T12:00:48.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "bank.cs",
+              "DocumentMoniker": "C:\\Gss Projects\\File Handling and multi threading\\bankservicesystem\\bank.cs",
+              "RelativeDocumentMoniker": "bank.cs",
+              "ToolTip": "C:\\Gss Projects\\File Handling and multi threading\\bankservicesystem\\bank.cs",
+              "RelativeToolTip": "bank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:50:09.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Gss Projects\\File Handling and multi threading\\bankservicesystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Gss Projects\\File Handling and multi threading\\bankservicesystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:49:39.207Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
